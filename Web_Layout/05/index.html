@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weblayout 05</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        /* header style */
+        header {
+            width: 100%;
+            height: 80px;
+            background-color: black;
+            color: #fff;
+            text-align: center;
+            line-height: 80px;
+            margin-bottom: 10px;
+        }
+
+        /* this is nav bar area */
+        nav {
+            width: 100%;
+            height: 50px;
+            background-color: brown;
+            margin-bottom: 10px;
+            text-align: center;
+
+        }
+
+        nav a {
+            display: inline-block;
+            text-decoration: underline;
+            padding: 0 25px;
+            color: #f3f3f6;
+            margin: 15px;
+            text-decoration-color: gold;
+            text-decoration-thickness: 5px;
+        }
+
+        a:hover {
+            background-color: aqua;
+            text-decoration-color: rgb(255, 0, 55);
+        }
+
+        /* section style */
+        section {
+            width: 100%;
+            height: 500px;
+            background-color: #ccc;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 20px;
+            margin-bottom: 1px;
+        }
+
+        /* content A */
+        .content_A {
+            width: calc(50% - 10px);
+            background-color: yellow;
+        }
+
+        /* content B  */
+
+
+        .content_B {
+            width: calc(50% - 10px);
+            background-color: yellow;
+        }
+
+
+        /* content B of p and h2 */
+        /* content A of p and h2 */
+        h2 {
+            color: blue;
+            text-align: center;
+            background-color: aqua;
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        p {
+            background-color: deeppink;
+            text-align: center;
+            padding: 10px;
+            margin: 30px;
+        }
+
+        /* this is footer style */
+
+        footer{
+            width: 100%;
+            height: 80px;
+            background-color: black;
+            color: #fff;
+            text-align: center;
+            line-height: 80px;
+            margin: 10px;
+        }
+
+        footer,
+        .foot {
+            text-align: center;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>This is Header section</h1>
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">contact</a>
+    </nav>
+
+    <section>
+        <div class="content_A">
+            <h2 class="nir">This is content A are</h2>
+            <p>This is content A section</p>
+        </div>
+
+        <div class="content_B">
+
+            <h2>This is cintent B are</h2>
+            <p>This is also content B section</p>
+        </div>
+    </section>
+    <footer>
+        <p class="foot">&copy;2026|NIRMAL| JAISHI|KATIKOT|</p>
+    </footer>
+</body>
+
+</html>
